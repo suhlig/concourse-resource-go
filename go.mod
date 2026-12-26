@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/onsi/ginkgo/v2 v2.39.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/gomega v1.47.3
 	github.com/spf13/cobra v1.10.2
 )
 
